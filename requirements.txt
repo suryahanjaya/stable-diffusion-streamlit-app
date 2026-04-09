@@ -1,0 +1,10 @@
+streamlit
+pyngrok
+torch
+diffusers
+transformers
+accelerate
+safetensors
+Pillow
+numpy
+streamlit-drawable-canvas==0.8.0
